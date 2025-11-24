@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #05060d;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.logo {
+  max-height: 50px;
+}
+
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  height: 70px;
+  backdrop-filter: blur(12px);
+  background: rgba(20, 20, 30, 0.35);
+  border-bottom: 1px solid rgba(0, 150, 255, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+  box-shadow: 0 0 18px rgba(0, 180, 255, 0.4);
+}
+
+.navbar nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #aee4ff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #63b4ff;
+  text-shadow: 0 0 12px #46d8ff;
+}
+
+
+.hero {
+  background: url(galaksi3.jpg) center/cover no-repeat fixed;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(0,0,0,0.6), #02030b);
+  backdrop-filter: blur(3px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  animation: fadeGlow 1.8s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeGlow {
+  0% { opacity: 0; transform: scale(0.92); filter: blur(3px); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+.hero h1 {
+  font-size: 50px;
+  background: linear-gradient(90deg, #5ac8ff, #c061ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 25px rgba(100, 200, 255, 0.5);
+}
+
+.hero p {
+  font-size: 20px;
+  color: #d7eaff;
+  opacity: 0.85;
+}
+
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: linear-gradient(45deg, #0ac8ff, #af47ff);
+  border-radius: 6px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  box-shadow: 0 0 14px #6ad8ff;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 20px #c57eff, 0 0 30px #7df3ff;
+}
+
+
+.about {
+  background: url(galaksi2.jpg) center/cover no-repeat fixed;
+  padding: 120px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 50px;
+  max-width: 900px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,150,255,0.2);
+  border-radius: 12px;
+  backdrop-filter: blur(15px);
+  animation: popUp 1.5s ease forwards;
+}
+
+/* @sulthon popUp {
+  0% { transform: translateY(40px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+} */
+
+.about-box h2 {
+  color: #5ac8ff;
+}
+
+.about-box p {
+  font-size: 20px;
+  color: #e4f7ff;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+  padding: 120px 20px;
+  background: linear-gradient(180deg, #05060d, #0b0d22);
+  text-align: center;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #3a72ff;
+  border-radius: 8px;
+  color: #fff;
+  backdrop-filter: blur(5px);
+}
+
+button {
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #2d5eff, #7b4dff);
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #6c88ff;
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  margin-top: 80px;
+  padding: 20px;
+  border-top: 1px solid rgba(120,120,255,0.2);
+  text-align: center;
+  color: #9ab7ff;
+}
+
+.footer-links a:hover {
+  color: #55b8ff;
+}
